@@ -111,7 +111,7 @@ export default class Chat {
   connectWebSocket() {
     const isProduction = window.location.hostname !== 'localhost';
     const wsUrl = isProduction 
-      ? 'wss://chat-backend.onrender.com'
+      ? 'wss://chat-zicw.onrender.com'
       : 'ws://localhost:3000';
 
     console.log(`Connecting to WebSocket: ${wsUrl}`);
